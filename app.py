@@ -15,7 +15,7 @@ except Exception:
 
 genai.configure(api_key=api_key)
 # Model name can be overridden in Secrets (GEMINI_MODEL) if Google retires this one
-MODEL_NAME = st.secrets.get("GEMINI_MODEL", "gemini-3.5-flash")
+MODEL_NAME = st.secrets.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 model = genai.GenerativeModel(MODEL_NAME)
 
 
