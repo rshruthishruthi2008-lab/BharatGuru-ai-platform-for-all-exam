@@ -5,6 +5,7 @@ import google.generativeai as genai
 st.set_page_config(page_title="BharatGuru - One App All Exams", page_icon="🎓", layout="wide")
 st.title("🎓 BharatGuru - One App, All Exams")
 st.caption("School to UPSC to Engineering | Syllabus + PYQ + Marking Scheme")
+st.caption("👩‍💻 Created by R Shruthi")
 
 # API Key - from Streamlit Secrets
 try:
@@ -164,4 +165,4 @@ with tab4:
                 f"Mark them clearly as practice questions modelled on past papers, not verbatim copies.")
             st.markdown(ask(prompt))
     st.caption("⚠️ AI-generated practice questions. Verify real PYQs on the official board/commission website.")
-    made by 'R.SHRUTHI"
+
