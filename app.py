@@ -164,3 +164,4 @@ with tab4:
                 f"Mark them clearly as practice questions modelled on past papers, not verbatim copies.")
             st.markdown(ask(prompt))
     st.caption("⚠️ AI-generated practice questions. Verify real PYQs on the official board/commission website.")
+    made by 'R.SHRUTHI"
